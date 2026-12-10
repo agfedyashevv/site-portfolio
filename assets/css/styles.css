@@ -380,7 +380,6 @@ body.modal-open { overflow: hidden; }
   transition: background .2s, color .2s;
 }
 .filter .filter-count { font-family: "IBM Plex Mono", monospace; font-size: 9.5px; color: #8b948e; }
-.filter-label--short { display: none; }
 .filter:hover { background: rgba(255, 255, 255, .55); }
 .filter.is-active { background: var(--accent); color: #fff; box-shadow: 0 5px 14px rgba(31, 92, 74, .2); }
 .filter.is-active .filter-count { color: rgba(255, 255, 255, .68); }
@@ -912,8 +911,6 @@ body.modal-open { overflow: hidden; }
   .case-grid { grid-template-columns: 1fr; }
   .case-card { max-width: 520px; width: 100%; }
   .filters { display: flex; flex-wrap: wrap; justify-content: center; overflow: visible; width: auto; top: 78px; border-radius: 18px; }
-  .filter-label--full { display: none; }
-  .filter-label--short { display: inline; }
   .service-grid { grid-template-columns: 1fr; }
   .service { min-height: 0; }
   .service h3 { max-width: 72%; }
