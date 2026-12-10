@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Александр — сайты, боты и приложения под задачу</title>
+  <meta name="description" content="Фрилансер-универсал: сайты и лендинги, VK и Telegram-боты, автоматизация, приложения для macOS. 17 проектов — от идеи до запуска.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Александр — сайты, боты и приложения под задачу">
+  <meta property="og:description" content="Фрилансер-универсал: сайты и лендинги, VK и Telegram-боты, автоматизация, приложения для macOS.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&amp;family=Onest:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Александр — на главную">
+      <span class="brand-mark" aria-hidden="true">/</span>
+      <span class="brand-name">Александр</span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#services">Направления</a>
+      <a href="#cases">Портфолио</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-cta" href="#contacts">Написать</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden>
+    <a href="#services">Направления</a>
+    <a href="#cases">Портфолио</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Первый экран ───────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <article class="hero-card">
+        <span class="sticker sticker--1" aria-hidden="true">сайты</span>
+        <span class="sticker sticker--2" aria-hidden="true">боты</span>
+
+        <figure class="polaroid">
+          <div class="photo">
+            <img src="assets/img/photo.webp" alt="Александр" width="700" height="700" decoding="async">
+          </div>
+        </figure>
+
+        <h1 id="hero-title">Привет, я Александр 👋</h1>
+        <p class="tagline">Создаю сайты, боты, тренажёры и приложения</p>
+
+        <nav class="pills" aria-label="Основные действия">
+          <a class="pill pill--solid" href="#cases">Смотреть кейсы <span aria-hidden="true">→</span></a>
+          <a class="pill" href="#about">Обо мне</a>
+        </nav>
+
+        <div class="socials" aria-label="Контакты">
+          <a class="social" href="#" data-key="tg" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11.4l5.6 1.7L11 19l3.3-4.2L19 17l2-13Z"/><path d="m8.6 13.1 8.9-6.2"/></svg>
+          </a>
+          <a class="social" href="#" data-key="mail" aria-label="Почта">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ── Направления ────────────────────────────── -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-card">
+        <div class="section-head">
+          <p class="eyebrow">Направления</p>
+          <h2 id="services-title">Что я делаю</h2>
+          <p class="section-lead">Разные направления и уровни сложности.</p>
+        </div>
+
+        <div class="service-grid">
+          <a class="service" href="#cases" data-filter="web" style="--tint: var(--mint)">
+            <span class="service-fx" aria-hidden="true"></span>
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-body">
+              <h3>Сайты и лендинги</h3>
+              <p>Страницы под конкретную задачу: рассказать о месте, предоставить услугу, привести заявку, самопрезентация. Адаптив под телефон, тексты.</p>
+              <p class="service-examples">tb · English Words · калькулятор</p>
+            </div>
+            <svg class="service-arrow" viewBox="0 0 60 34" aria-hidden="true"><path d="M3 26C20 6 37 7 53 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M42 8l12 7-9 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="service" href="#cases" data-filter="bot" style="--tint: var(--peach)">
+            <span class="service-fx" aria-hidden="true"></span>
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-body">
+              <h3>Боты и автоматизация</h3>
+              <p>VK и Telegram-боты 24/7 с встроенными ИИ-ассистентами. Выгрузки, парсинг и рутина без участия человека.</p>
+              <p class="service-examples">Lumi · Daily Fit · Яндекс.Диск</p>
+            </div>
+            <svg class="service-arrow" viewBox="0 0 60 34" aria-hidden="true"><path d="M3 26C20 6 37 7 53 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M42 8l12 7-9 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="service" href="#cases" data-filter="app" style="--tint: var(--sky)">
+            <span class="service-fx" aria-hidden="true"></span>
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-body">
+              <h3>Приложения и утилиты для macOS</h3>
+              <p>Инструменты в меню-баре и Dock: учёт заказов, задач, сроков и денег. Расшифровка видео и аудио, калькуляторы, трекеры, загрузки, пипетки, линейки.</p>
+              <p class="service-examples">Transcribe · FreeL · YT Downloader</p>
+            </div>
+            <svg class="service-arrow" viewBox="0 0 60 34" aria-hidden="true"><path d="M3 26C20 6 37 7 53 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M42 8l12 7-9 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="service" href="#cases" data-filter="game" style="--tint: var(--cream)">
+            <span class="service-fx" aria-hidden="true"></span>
+            <span class="service-num" aria-hidden="true">04</span>
+            <div class="service-body">
+              <h3>Игры и эксперименты</h3>
+              <p>Приложения для учёбы и проверки знаний: прогресс, повторение, статистика. Небольшие игры и викторины для развлечения.</p>
+              <p class="service-examples">Neon Dots · Магниты</p>
+            </div>
+            <svg class="service-arrow" viewBox="0 0 60 34" aria-hidden="true"><path d="M3 26C20 6 37 7 53 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M42 8l12 7-9 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Кейсы ──────────────────────────────────── -->
+    <section class="section" id="cases" aria-labelledby="cases-title">
+      <div class="section-card">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow">Портфолио</p>
+            <h2 id="cases-title">Кейсы</h2>
+            <p class="section-lead">Описания проектов: что это, что умеет и с чего все началось.</p>
+          </div>
+        </div>
+
+        <div class="filters" role="group" aria-label="Фильтр кейсов">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Все <span class="filter-count">17</span></button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false"><span class="filter-label filter-label--full">Сайты и лендинги</span><span class="filter-label filter-label--short">Сайты</span> <span class="filter-count">4</span></button>
+          <button type="button" class="filter" data-filter="bot" aria-pressed="false"><span class="filter-label filter-label--full">Боты и автоматизация</span><span class="filter-label filter-label--short">Боты</span> <span class="filter-count">3</span></button>
+          <button type="button" class="filter" data-filter="app" aria-pressed="false"><span class="filter-label filter-label--full">Приложения и утилиты</span><span class="filter-label filter-label--short">Приложения</span> <span class="filter-count">8</span></button>
+          <button type="button" class="filter" data-filter="game" aria-pressed="false"><span class="filter-label filter-label--full">Игры и эксперименты</span><span class="filter-label filter-label--short">Игры</span> <span class="filter-count">2</span></button>
+        </div>
+
+        <div class="case-grid" id="case-grid"></div>
+        <p class="case-empty" id="case-empty" hidden>В этом направлении пока нет кейсов.</p>
+      </div>
+    </section>
+
+    <!-- ── Как я работаю ──────────────────────────── -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="section-card">
+        <div class="section-head">
+          <p class="eyebrow">Процесс</p>
+          <h2 id="process-title">Как я работаю</h2>
+          <p class="section-lead">Понятные шаги и открытость в общении — чтобы не было сюрпризов.</p>
+        </div>
+
+        <div class="process-route">
+          <div class="process-track" aria-hidden="true"></div>
+          <ol class="steps">
+          <li>
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">01</span>
+              <h3>Обсуждаю задачу</h3>
+            </div>
+            <p>Разбираем с вами, что должно получиться и по какому признаку поймем, что все получилось.</p>
+          </li>
+          <li>
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">02</span>
+              <h3>Показываю прототип</h3>
+            </div>
+            <p>Собираю и показываю макет или рабочий прототип, который можно открыть и потрогать.</p>
+          </li>
+          <li>
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">03</span>
+              <h3>Доработка и проверка</h3>
+            </div>
+            <p>Пользуюсь сам, как обычный человек, и ищу, что сломано или неудобно.</p>
+          </li>
+          <li>
+            <div class="step-head">
+              <span class="step-num" aria-hidden="true">04</span>
+              <h3>Запускаю и передаю</h3>
+            </div>
+            <p>Выкладываю и передаю проект, объясняю, как им пользоваться, остаюсь на связи по вопросам.</p>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Обо мне ────────────────────────────────── -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-card about">
+        <figure class="about-photo">
+          <div class="photo photo--about">
+            <img src="assets/img/photo.webp" alt="Александр" width="700" height="700" loading="lazy" decoding="async">
+          </div>
+        </figure>
+
+        <div class="about-copy">
+          <p class="eyebrow">Обо мне</p>
+          <h2 id="about-title">С любопытством к технологиям</h2>
+          <p>Меня зовут Александр. Люблю превращать идеи в работающие цифровые продукты. От лендингов до внутренних систем учёта. От небольших утилит, до обучающих тренажёров. Создаю сайты, ВК и Telegram боты, тесты и викторины. Встраиваю ИИ-ассистентов в приложения.</p>
+          <p>В работе сочетаю современные технологии, нейросети и собственный подход к решению задач. Для меня важно качественно и в срок выполнить работу, сделать удобный и соответствующий вашим требованиям продукт.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Контакты ───────────────────────────────── -->
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="section-card contacts contacts--switchboard">
+        <p class="eyebrow">Контакты</p>
+        <h2 id="contacts-title">Расскажите о своей задаче или идее</h2>
+        <p class="contacts-lead">Напишите в мессенджер или на почту. Отвечу, задам вопросы.</p>
+
+        <div class="patch">
+          <span class="patch-hub-label" aria-hidden="true">связь</span>
+          <span class="patch-hub" aria-hidden="true"></span>
+          <svg class="patch-cables" viewBox="0 0 800 178" preserveAspectRatio="none" aria-hidden="true">
+            <path class="cable cable--tg" d="M400 0 C400 96, 200 52, 200 176"/>
+            <path class="cable cable--mail" d="M400 0 C400 96, 600 52, 600 176"/>
+          </svg>
+
+          <div class="patch-grid">
+            <a class="jack jack--tg" href="#" data-key="tg" data-name="Telegram" aria-label="Написать в Telegram">
+              <span class="jack-dot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11.4l5.6 1.7L11 19l3.3-4.2L19 17l2-13Z"/><path d="m8.6 13.1 8.9-6.2"/></svg>
+              </span>
+              <span class="jack-name">Telegram</span>
+            </a>
+
+            <a class="jack jack--mail" href="#" data-key="mail" data-name="Почта" aria-label="Написать на почту">
+              <span class="jack-dot" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <span class="jack-name">Почта</span>
+            </a>
+          </div>
+
+          <p class="patch-status" aria-live="polite">На связи: <b id="switch-name">Telegram</b></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026</span>
+    <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <!-- ── Модальное окно кейса ────────────────────── -->
+  <dialog class="modal" id="case-modal" aria-labelledby="modal-title">
+    <div class="modal-card" id="modal-card" tabindex="-1">
+      <header class="modal-header">
+        <div class="modal-heading">
+          <p class="modal-cat" id="modal-cat"></p>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="modal-body">
+        <div class="modal-text">
+          <div>
+            <h3>О проекте</h3>
+            <p id="modal-description"></p>
+          </div>
+          <div class="modal-task">
+            <h3>С чего началось</h3>
+            <p id="modal-task"></p>
+          </div>
+        </div>
+
+        <a class="pill pill--solid modal-link" id="modal-link" target="_blank" rel="noopener noreferrer" hidden>Посмотреть проект <span aria-hidden="true">→</span></a>
+
+        <div class="modal-demo" id="modal-demo" hidden>
+          <p class="modal-demo-title">Демо-доступ</p>
+          <dl class="modal-demo-list">
+            <div>
+              <dt>Логин</dt>
+              <dd id="demo-login"></dd>
+            </div>
+            <div>
+              <dt>Пароль</dt>
+              <dd id="demo-password"></dd>
+            </div>
+          </dl>
+          <p class="modal-demo-note">Это доступ к вымышленным данным. Режим - только просмотр.</p>
+        </div>
+
+        <div class="modal-gallery" id="modal-gallery" hidden></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ── Просмотр скриншотов ─────────────────────── -->
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр скриншотов" tabindex="-1">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть просмотр">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Предыдущий скриншот">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="">
+      <figcaption class="lightbox-counter" id="lightbox-counter" aria-live="polite"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Следующий скриншот">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog>
+
+  <script src="assets/js/projects.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

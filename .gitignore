@@ -1,0 +1,13 @@
+.DS_Store
+
+draft/
+sources/
+notes/
+tmp/
+
+.claude/
+
+.env
+.env.*
+*.key
+*.pem
