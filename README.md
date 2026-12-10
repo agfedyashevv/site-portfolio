@@ -44,7 +44,6 @@
 
 | Что | Где | Действие |
 |---|---|---|
-| **OG-картинка** | `index.html`, метатеги Open Graph | Обложка для превью ссылки в мессенджерах: JPG/PNG 1200×630, затем `og:image` с полным адресом |
 | **Домен** | GitHub Pages | Выбрать адрес: `agfedyashevv.github.io` или `/site-portfolio/` |
 | **English Words** | `projects.js` | Домен `pages.dev` с 31 октября блокируется в РФ: оставить ссылку, заменить на GitHub или убрать |
 
